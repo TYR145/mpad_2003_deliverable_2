@@ -165,12 +165,13 @@ Used “ctrl+f” to replace all number ‘1’ with YES and all number ‘0' wi
 *Figure 6: Further down the dataset, showcasing orange cells.*
 
 ### 2.3. Analyzing Data
-![](cleaneddata-pivot-table.jpg)
-*Figure 7: Pivot table displaying number and total number of toilets per month range.*
+![](cleaned-up-pivot-table-REDO.png)
+*Figure 7: Pivot table counting all toilets and total amount per monthly range.*
 
-![](cleaneddata-stacked-bar-chart.jpg)
-*Figure 8: Visualization chart of availability each month, excluding N/A, and categorized by facility group*
+![](cleaned-up-stacked-bar-chart-REDO.png)
+*Figure 8: Visualization chart of availability per month, excluding N/A, colours represent month toilets close*
 
+<br>
 The purpose of the variables is to show seasonal availability of public washrooms. The best data elements to provide this information are ‘Season Start’ and ‘Season End’ as they can provide the number of washrooms available per season.  The significant number of N/A values across the various months highlights the limitation of the dataset, especially the lack of detailed information on seasonal public washrooms. Further investigation into locations without detailed seasonal availability may identify if there is some kind of pattern that could help in future data collection.
 
 
@@ -200,7 +201,7 @@ Other elements to tell this story would be to interview city councillors to know
 <!--Include a list of your references here. Please follow [APA](https://apastyle.apa.org/style-grammar-guidelines/references) or [MLA](https://www.mla.org/MLA-Style) guidelines for references. Hanging paragraphs aren't required though.-->
 
 Mr. Rooter Plumbing. (2026, 01 03). *Canadians Rank Public Washrooms*. 
-[https://www.mrrooter.ca/.](https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/)
+[https://www.mrrooter.ca/.](https://www.mrrooter.ca/)
 
 
 
