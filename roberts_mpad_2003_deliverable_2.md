@@ -47,7 +47,8 @@ The selected Dataset is the City of Ottawa's Database about <ins>[Public Washroo
 ![](downloading-database-imported.jpg)
 *Figure 4: First 28 rows of fully imported Database.*
 
-**Public GoogleSheets Link:** <ins> https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing </ins>
+## link test
+**Public GoogleSheets Link:** (https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing)
 
 **Dataset Observations:**
 The dataset appears consistent across 52 columns and 180 rows. Information starts off dense towards the left and gradually gets more spaced out the farther the columns reach the right, where most data is duplicated to adapt French translations. However the final 2 rows and columns are completely empty. 
@@ -199,10 +200,9 @@ Other elements to tell this story would be to interview city councillors to know
 
 <!--Include a list of your references here. Please follow [APA](https://apastyle.apa.org/style-grammar-guidelines/references) or [MLA](https://www.mla.org/MLA-Style) guidelines for references. Hanging paragraphs aren't required though.-->
 
-## Link test
+## Link
 Mr. Rooter Plumbing. (2026, 01 03). *Canadians Rank Public Washrooms*. [https://www.mrrooter.ca/. 
-Retrieved 11 05, 2026, from https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/](https://www.mrrooter.ca/. 
-Retrieved 11 05, 2026, from https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/)
+Retrieved 11 05, 2026, from https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/]
 
 
 
