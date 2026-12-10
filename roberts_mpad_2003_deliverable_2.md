@@ -28,7 +28,7 @@ And to create an unordered list, we simply put a star (`*`) before each item. --
 
 ## 1. Getting Data
 
-The selected Dataset is the City of Ottawa's Database about <ins>[Public Washrooms](https://open.ottawa.ca/datasets/ottawa::public-washrooms/about).</ins>
+The selected Dataset is the City of Ottawa's Database about [Public Washrooms](https://open.ottawa.ca/datasets/ottawa::public-washrooms/about).
 
 **IMPORT INTO GOOGLE SHEETS:** 
 
@@ -47,8 +47,9 @@ The selected Dataset is the City of Ottawa's Database about <ins>[Public Washroo
 ![](downloading-database-imported.jpg)
 *Figure 4: First 28 rows of fully imported Database.*
 
-## link test
-**Public GoogleSheets Link:** (https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing)
+## link test #2
+**Public GoogleSheets Link:** 
+[https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing)
 
 **Dataset Observations:**
 The dataset appears consistent across 52 columns and 180 rows. Information starts off dense towards the left and gradually gets more spaced out the farther the columns reach the right, where most data is duplicated to adapt French translations. However the final 2 rows and columns are completely empty. 
