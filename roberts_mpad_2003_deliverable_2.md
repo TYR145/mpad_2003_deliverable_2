@@ -98,9 +98,6 @@ No invalid category entries have been found. All cells that are not empty follow
 
 Locations RECREATION, ARTS and CULTURE, and CIVIC ADMINISTRATION make up most of the facility group names, ranging from 10 to 73. In contrast, PROTECTIVE SERVICES, SOCIAL SERVICES and GENERAL PURPOSE are the outliers ranging from 1 to 3 locations.
 
-
-
-
 **Column J, K, L - SEASONAL**
 Column J follows a binary classification system with 108 rows containing ‘0’ and 69 rows containing ‘1’. Each value correlates with the months marking the start (K) and end (L) time they’re open. Every value of ‘1’ has seasonal month conditions, while ‘0’ has conditions marked with “NA”.
 
@@ -163,6 +160,7 @@ Used “ctrl+f” to replace all number ‘1’ with YES and all number ‘0' wi
 
 ![](cleaned-up-dataset2.jpg)
 *Figure 6: Further down the dataset, showcasing orange cells.*
+<br>
 
 ### 2.3. Analyzing Data
 ![](cleaned-up-pivot-table-REDO.png)
@@ -186,6 +184,8 @@ The purpose of the variables is to show seasonal availability of public washroom
 ![](chart-screen-capture.png)<br>
 *Figure 3: This exploratory chart shows...*
 -->
+<br>
+<br>
 
 ## 3. Delivering Data
 
@@ -194,7 +194,7 @@ It would be interesting to get information on the public's perception of who use
 Another thing to consider is do they have issues with locations and hours? There could be a potential link to race and wealth. According to this survey, Canadians Rank Public Washrooms; hygiene and favourite locations would indicate that wealthier locations are better. People with disposable income frequent sit-down restaurants, airports, and malls more than people with lower incomes (Mr. Rooter Plumbing, 2026). Also racialization is associated with drug abuse and homelessness; would the public be ready to financially support public toilets if these weren’t concerns, or does it not play a part?
 
 Other elements to tell this story would be to interview city councillors to know if they’ve heard any opinions on public toilets within the areas they represent. Do they know if any communities expressed a need for changes to public toilet regulations? What could the councillors do in response? Also, what about the general public? It’d be nice to gather their thoughts on who needs public toilets or who they feel shouldn’t based on city location/availability, or business owners who may have signs stating conditions for their toilet usages and what makes them remove access. And finally, city staff could offer a better understanding of how public washrooms’ funding is granted or how operating hours are decided.
-
+<br>
 
 ## 4. References
 
