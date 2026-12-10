@@ -4,6 +4,9 @@
 **Presented to:** Jean-Sébastien Marier<br>
 <br>
 
+added text test
+
+
 # Deliverable 2: Exploratory Data Analysis (EDA)
 
 <!--Use one hashtag symbol (`#`) to create a level 1 heading like this one.
