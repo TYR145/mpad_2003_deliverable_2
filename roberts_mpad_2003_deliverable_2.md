@@ -4,8 +4,6 @@
 **Presented to:** Jean-Sébastien Marier<br>
 <br>
 
-added text test
-
 
 # Deliverable 2: Exploratory Data Analysis (EDA)
 
@@ -47,7 +45,7 @@ The selected Dataset is the City of Ottawa's Database about [Public Washrooms](h
 ![](downloading-database-imported.jpg)
 *Figure 4: First 28 rows of fully imported Database.*
 
-## link test #2
+
 **Public GoogleSheets Link:** 
 [https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1WWs_5XDITIMu7ZMi5Y0k4jcVvdXTl-t2ZMsUHL9qOp0/edit?usp=sharing)
 
@@ -201,9 +199,8 @@ Other elements to tell this story would be to interview city councillors to know
 
 <!--Include a list of your references here. Please follow [APA](https://apastyle.apa.org/style-grammar-guidelines/references) or [MLA](https://www.mla.org/MLA-Style) guidelines for references. Hanging paragraphs aren't required though.-->
 
-## Link
-Mr. Rooter Plumbing. (2026, 01 03). *Canadians Rank Public Washrooms*. [https://www.mrrooter.ca/. 
-Retrieved 11 05, 2026, from https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/]
+Mr. Rooter Plumbing. (2026, 01 03). *Canadians Rank Public Washrooms*. 
+[https://www.mrrooter.ca/.](https://www.mrrooter.ca/about/blog/best-bathrooms-in-canada/)
 
 
 
